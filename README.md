@@ -1,0 +1,2 @@
+# Migelino-OS
+Os simplified
